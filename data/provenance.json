@@ -1,0 +1,74 @@
+{
+  "atlas_package_version": "0.1.0",
+  "datasets": {
+    "gaia_dr3": {
+      "local_file_mtime_utc": "2026-05-25T14:12:08Z",
+      "matched_sources": 444,
+      "output_path": "data/raw/gaia_dr3_host_sources.csv",
+      "provenance_status": "recorded_from_existing_local_file",
+      "recorded_utc": "2026-05-25T19:10:57Z",
+      "release_note": "Gaia Data Release 3 (Gaia Collaboration et al. 2023, A&A 674, A1)",
+      "row_count": 445,
+      "service": "Gaia ESA TAP",
+      "table": "gaiadr3.gaia_source",
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync"
+    },
+    "gaia_dr3_neighbors": {
+      "g_mag_limit": 21.0,
+      "local_file_mtime_utc": "2026-05-25T16:02:34Z",
+      "output_path": "data/raw/gaia_dr3_high_value_neighbors.csv",
+      "provenance_status": "recorded_from_existing_local_file",
+      "queried_hosts": 9,
+      "recorded_utc": "2026-05-25T19:10:57Z",
+      "release_note": "Gaia Data Release 3 (Gaia Collaboration et al. 2023, A&A 674, A1)",
+      "row_count": 29,
+      "search_radius_arcsec": 30.0,
+      "service": "Gaia ESA TAP",
+      "table": "gaiadr3.gaia_source neighbor cone searches",
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync"
+    },
+    "galex_mast": {
+      "hosts_with_matches": 178,
+      "local_file_mtime_utc": "2026-05-25T16:29:08Z",
+      "output_path": "data/raw/galex_uv_host_matches.csv",
+      "provenance_status": "recorded_from_existing_local_file",
+      "query_epoch": 2010.0,
+      "recorded_utc": "2026-05-25T19:10:57Z",
+      "release_note": "GALEX final data release (Bianchi et al. 2017, ApJS 230, 24)",
+      "row_count": 457,
+      "search_radius_arcsec": 10.0,
+      "service": "MAST Catalogs",
+      "table": "Galex (GR6/GR7 unified catalog)",
+      "url": "https://mast.stsci.edu"
+    },
+    "nasa_exoplanet_archive": {
+      "adql_query": "select\n  pl_name,\n  hostname,\n  gaia_dr3_id,\n  tic_id,\n  ra,\n  dec,\n  rastr,\n  decstr,\n  sy_dist,\n  sy_disterr1,\n  sy_disterr2,\n  sy_vmag,\n  sy_kmag,\n  sy_gaiamag,\n  sy_snum,\n  sy_pnum,\n  sy_pmra,\n  sy_pmdec,\n  st_spectype,\n  st_teff,\n  st_tefferr1,\n  st_tefferr2,\n  st_rad,\n  st_mass,\n  st_logg,\n  st_met,\n  st_metratio,\n  st_age,\n  pl_orbper,\n  pl_orbsmax,\n  pl_orbsmaxerr1,\n  pl_orbsmaxerr2,\n  pl_rade,\n  pl_radeerr1,\n  pl_radeerr2,\n  pl_bmasse,\n  pl_eqt,\n  pl_eqterr1,\n  pl_eqterr2,\n  pl_insol,\n  pl_insolerr1,\n  pl_insolerr2,\n  pl_trandep,\n  pl_trandur,\n  pl_ntranspec,\n  tran_flag,\n  discoverymethod,\n  disc_year\nfrom pscomppars\nwhere st_teff is not null\n  and st_teff <= 4000\norder by hostname, pl_name",
+      "fetched_utc": "2026-05-26T12:19:02Z",
+      "output_path": "data/raw/nasa_exoplanet_archive_pscomppars.csv",
+      "release_note": "rolling planetary systems composite parameters table",
+      "row_count": 644,
+      "service": "NASA Exoplanet Archive TAP",
+      "table": "pscomppars",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync"
+    },
+    "tess_mast": {
+      "fetched_utc": "2026-05-25T18:54:27Z",
+      "hosts_with_flare_candidates": 3,
+      "hosts_with_usable_lc": 26,
+      "local_file_mtime_utc": "2026-05-25T18:54:27Z",
+      "max_products_per_host": 3,
+      "min_planet_followup_score": 0,
+      "output_path": "data/raw/tess_activity_hosts.csv",
+      "provenance_status": "fetched_from_archive_local_metadata_refreshed",
+      "recorded_utc": "2026-05-25T19:10:57Z",
+      "release_note": "TESS Mission, Ricker et al. 2015, JATIS 1, 014003",
+      "row_count": 47,
+      "service": "MAST Observations",
+      "table": "TESS timeseries (SPOC PDCSAP/SAP light curves)",
+      "url": "https://mast.stsci.edu"
+    }
+  },
+  "last_updated_utc": "2026-05-26T12:19:02Z",
+  "platform": "Windows-11-10.0.28000-SP0",
+  "python_version": "3.13.13"
+}
